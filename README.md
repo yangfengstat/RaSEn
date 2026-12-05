@@ -9,6 +9,8 @@ library(devtools)
 install_github("yangfengstat/RaSEn")
 ```
 
+[RaSEn quickstart](https://yangfengstat.github.io/software/rasen/): a runnable R example comparing RaSE with full-feature LDA.
+
 # Multi RaSE
 ## Generate Data
 ```
